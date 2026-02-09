@@ -1,5 +1,6 @@
 demo/
 demo
+run_tests
 *.o
 .vscode/
 .idea/

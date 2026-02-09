@@ -38,3 +38,12 @@ Manually with `g++`:
 g++ -std=c++17 -Iinclude examples/demo.cpp -o demo
 ./demo
 ```
+
+## Running Tests
+
+To run the standalone unit tests:
+
+```bash
+g++ -std=c++17 -Iinclude tests/test_printer.cpp -o run_tests
+./run_tests
+```

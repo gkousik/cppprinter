@@ -28,29 +28,11 @@ int main() {
 
 ## Integration
 
-### Manual
-
 Copy the `include/cppprinter` directory to your project's include path.
-
-### CMake
-
-```cmake
-add_library(your_target ...)
-target_include_directories(your_target PRIVATE path/to/cppprinter/include)
-```
 
 ## Building the Demo
 
-If you have `cmake`:
-
-```bash
-mkdir build && cd build
-cmake ..
-make
-./demo
-```
-
-Or manually with `g++`:
+Manually with `g++`:
 
 ```bash
 g++ -std=c++17 -Iinclude examples/demo.cpp -o demo

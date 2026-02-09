@@ -1,0 +1,6 @@
+build/
+demo/
+demo
+*.o
+.vscode/
+.idea/

@@ -5,10 +5,10 @@ third_party {
     type: GIT
     value: "https://github.com/nlohmann/json"
   }
-  version: "8167d2f64122c3ef7e5a0d9cab239fdba37aa54c"
+  version: "a0e9fb1e638cfbb5b8b556b7c51eaa81977bad48"
   last_upgrade_date {
-    year: 2026
-    month: 2
+    year: 2025
+    month: 11
     day: 27
   }
 }

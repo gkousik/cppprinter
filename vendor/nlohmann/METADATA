@@ -1,0 +1,14 @@
+name: "json"
+description: "JSON for Modern C++"
+third_party {
+  url {
+    type: GIT
+    value: "https://github.com/nlohmann/json"
+  }
+  version: "8167d2f64122c3ef7e5a0d9cab239fdba37aa54c"
+  last_upgrade_date {
+    year: 2026
+    month: 2
+    day: 27
+  }
+}

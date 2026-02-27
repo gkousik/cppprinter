@@ -1,10 +1,21 @@
 #include <iostream>
 #include "cppprinter/printer.hpp"
+#include "../vendor/nlohmann/json.hpp"
 
 using namespace cppprinter;
+using json = nlohmann::json;
 
 int main() {
     std::cout << Style::Bold << Color::BrightCyan << "--- CppPrinter Demo ---" << reset << std::endl << std::endl;
+
+    json j = {
+        {"name", "CppPrinter Demo"},
+        {"version", 1.0},
+        {"features", {"ANSI colors", "Styles", "Vendor dependencies"}}
+    };
+
+    std::cout << Color::Magenta << "JSON Data:" << reset << std::endl;
+    std::cout << Color::Cyan << j.dump(4) << reset << std::endl << std::endl;
 
     std::cout << Color::Red << "This is Red text" << reset << std::endl;
     std::cout << Color::Green << "This is Green text" << reset << std::endl;
